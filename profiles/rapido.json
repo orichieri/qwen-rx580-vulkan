@@ -1,0 +1,51 @@
+{
+  "providers": {
+    "local": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "apiKey": "local",
+        "baseURL": "http://127.0.0.1:18090/rapido/v1",
+        "chunkTimeout": 600000,
+        "headerTimeout": 600000
+      },
+      "models": {
+        "qwen-local": {
+          "capabilities": {
+            "tools": true
+          },
+          "limit": {
+            "output": 4096,
+            "context": 16384
+          },
+          "name": "Qwen 9B - rapido"
+        }
+      },
+      "name": "IA Local"
+    }
+  },
+  "model": "local/qwen-local",
+  "default_agent": "build",
+  "agents": {
+    "build": {
+      "permissions": [
+        {
+          "effect": "deny",
+          "action": "*",
+          "resource": "*"
+        },
+        {
+          "effect": "ask",
+          "action": "read",
+          "resource": "*"
+        },
+        {
+          "effect": "ask",
+          "action": "edit",
+          "resource": "*"
+        }
+      ],
+      "mode": "primary",
+      "system": "Responda em português. Leia antes de editar. Preserve alterações existentes. Para terminal, indique o perfil Completo."
+    }
+  }
+}

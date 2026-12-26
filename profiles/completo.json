@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "local": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "apiKey": "local",
+        "baseURL": "http://127.0.0.1:18090/completo/v1",
+        "chunkTimeout": 600000,
+        "headerTimeout": 600000
+      },
+      "models": {
+        "qwen-local": {
+          "capabilities": {
+            "tools": true
+          },
+          "limit": {
+            "output": 4096,
+            "context": 16384
+          },
+          "name": "Qwen 9B - completo"
+        }
+      },
+      "name": "IA Local"
+    }
+  },
+  "model": "local/qwen-local",
+  "default_agent": "build"
+}

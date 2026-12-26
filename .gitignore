@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.gguf
+*.zip
+*.log
+*.part
+llama/
+results/
+.env*
+opencode.json
+settings.json
