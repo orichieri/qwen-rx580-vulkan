@@ -1,6 +1,21 @@
-# Qwen3.5 9B na Radeon RX 580 com Vulkan
+<p align="center"><img src="assets/readme-mark.svg" width="120" alt="Qwen3.5 9B na Radeon RX 580"></p>
 
-Guia em português para Windows 11, com benchmark reproduzível, painel opcional e integração experimental com OpenCode no T3 Code. Uma RX 580 2048SP de **8 GB** foi testada. As variantes de 4 GB e outros drivers podem exigir ajustes.
+<h1 align="center">Qwen3.5 9B na Radeon RX 580</h1>
+
+<p align="center"><b>Rode um modelo de 9 bilhões de parâmetros na sua RX 580.</b><br>Guia para Windows 11 com llama.cpp, testes reproduzíveis em Vulkan e integração experimental com OpenCode no T3 Code.</p>
+
+<p align="center">
+  <a href="https://github.com/orichieri/qwen-rx580-vulkan/stargazers"><img src="https://img.shields.io/github/stars/orichieri/qwen-rx580-vulkan?style=for-the-badge&amp;logo=github&amp;color=BD3F38" alt="Estrelas"></a>
+  <a href="https://github.com/orichieri/qwen-rx580-vulkan/commits/main/"><img src="https://img.shields.io/github/last-commit/orichieri/qwen-rx580-vulkan?style=for-the-badge&amp;label=Atualiza%C3%A7%C3%A3o&amp;color=BD3F38" alt="Último commit"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/badge/RX%20580%202048SP-BD3F38?style=flat-square" alt="RX 580 2048SP"> <img src="https://img.shields.io/badge/8%20GB%20VRAM-40516B?style=flat-square" alt="8 GB VRAM"> <img src="https://img.shields.io/badge/Vulkan-40516B?style=flat-square" alt="Vulkan"> <img src="https://img.shields.io/badge/Q4__K__M-40516B?style=flat-square" alt="Q4_K_M"> <img src="https://img.shields.io/badge/MIT-40516B?style=flat-square" alt="MIT"></p>
+
+<p align="center"><b><a href="#início-rápido">Início rápido</a></b> · <a href="#como-escolher-os-parâmetros">Benchmark</a> · <a href="#painel-opcional-para-windows">Painel</a> · <a href="#t3-code-e-opencode-267">OpenCode</a> · <a href="#licença">Licença</a></p>
+
+---
+
+> [!NOTE]
+> Na RX 580 2048SP de 8 GB testada, a melhor configuração atingiu **102,15 tokens/s de entrada** e **15,67 tokens/s de geração**. Placas de 4 GB e outros drivers podem exigir ajustes.
 
 ## Início rápido
 
